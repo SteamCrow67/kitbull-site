@@ -143,22 +143,65 @@
   }
   
   /* ---------- VIDEO ---------- */
-  .video-wrap { max-width: 900px; margin: 0 auto; }
-  .video-placeholder {
-    aspect-ratio: 16 / 9;
-    background: #1f1d1b;
-    color: var(--paper);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 20px;
-    border-radius: 6px;
-    font-size: 1.05em;
-  }
-  .caption { text-align: center; font-style: italic; color: var(--graphite-soft); margin-top: 14px; }
-  
+ /* ---------- VIDEO: CTA-карточка ---------- */
+.video-cta {
+  background: #1f1d1b;
+  color: var(--paper);
+  border-radius: 10px;
+  padding: 44px 28px 40px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(31, 29, 27, 0.22);
+}
+
+.video-cta-icon {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--ochre);
+  color: #1f1d1b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5em;
+  padding-left: 6px;            /* оптически центрируем треугольник ▶ */
+  box-shadow: 0 0 0 10px rgba(212, 165, 116, 0.18);
+  transition: transform 0.2s ease;
+}
+
+.video-cta:hover .video-cta-icon { transform: scale(1.07); }
+
+.video-cta h3 {
+  margin: 0 0 8px;
+  font-size: 1.5em;
+  color: var(--paper);
+}
+
+.video-cta p {
+  margin: 0 0 26px;
+  color: #c9c2b5;
+}
+
+/* кнопка внутри тёмной карточки — светлая, иначе сливается с фоном */
+.video-cta .btn-primary {
+  background: var(--paper);
+  color: var(--graphite);
+  border-color: var(--paper);
+}
+.video-cta .btn-primary:hover {
+  background: var(--ochre);
+  border-color: var(--ochre);
+  color: #1f1d1b;
+}
+
+.btn-large {
+  padding: 15px 32px;
+  font-size: 1.05em;
+}
+
+.video-wrap .caption {
+  margin-top: 18px;
+}
   
   /* ---------- CHARACTERS ---------- */
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
