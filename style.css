@@ -143,7 +143,7 @@
   }
   
   /* ---------- VIDEO ---------- */
-   .video-wrap { max-width: 900px; margin: 0 auto; }
+  .video-wrap { max-width: 900px; margin: 0 auto; }
   .video-placeholder {
     aspect-ratio: 16 / 9;
     background: #1f1d1b;
@@ -158,6 +158,7 @@
     font-size: 1.05em;
   }
   .caption { text-align: center; font-style: italic; color: var(--graphite-soft); margin-top: 14px; }
+  
   
   /* ---------- CHARACTERS ---------- */
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
