@@ -143,7 +143,7 @@
   }
   
   /* ---------- VIDEO ---------- */
-  .video-wrap { max-width: 900px; margin: 0 auto; }
+   .video-wrap { max-width: 900px; margin: 0 auto; }
   .video-placeholder {
     aspect-ratio: 16 / 9;
     background: #1f1d1b;
